@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Bio - KwanHo Tam"
+title                    : "KwanHo Tam"
 title_separator          : "-"
 name                     : &name "KwanHo Tam"
 description              : &description "Third-year CS student at SJTU and research intern at X-LANCE, working on spatial audio."   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -24,7 +24,7 @@ repository               : "Sakura-Dusk/Sakura-Dusk.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "KwanHo Tam"
   pronouns         : # example: "she/her"  
   bio              : "Third-year CS student at SJTU and research intern at X-LANCE, working on spatial audio." # "Short biography for the left-hand sidebar"
   location         : "Shanghai, China"
