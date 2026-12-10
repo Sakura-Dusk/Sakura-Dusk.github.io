@@ -19,7 +19,7 @@ Research Interest
 
 Publications
 ======
- - Wen Wen\*, Bohan Li\*, **KwanHo Tam**, et al. “MESH: Multi-receiver Evaluation of Spatial Hearing across Egocentric and Allocentric Views” arXiv Preprint. 2026.
+ - Wen Wen\*, Bohan Li\*, **KwanHo Tam**, et al. “[MESH: Multi-receiver Evaluation of Spatial Hearing across Egocentric and Allocentric Views](https://arxiv.org/abs/2611.16787)” arXiv Preprint. 2026.
 
 Honors
 ======
