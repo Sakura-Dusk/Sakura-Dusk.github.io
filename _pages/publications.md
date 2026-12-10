@@ -8,10 +8,11 @@ redirect_from:
 
 {% include base_path %}
 
-Preprints
-======
+## Preprints
 
-## [MESH: Multi-receiver Evaluation of Spatial Hearing across Egocentric and Allocentric Views](https://arxiv.org/abs/2611.16787)
+
+[MESH: Multi-receiver Evaluation of Spatial Hearing across Egocentric and Allocentric Views](https://arxiv.org/abs/2611.16787)
+------
 
 
 Published in *arXiv Preprint*, 2026
