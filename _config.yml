@@ -23,7 +23,7 @@ repository               : "Sakura-Dusk/Sakura-Dusk.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "avatar.png"
   name             : "KwanHo Tam"
   pronouns         : # example: "she/her"  
   bio              : "Third-year CS student at SJTU and research intern at X-LANCE, working on spatial audio." # "Short biography for the left-hand sidebar"
